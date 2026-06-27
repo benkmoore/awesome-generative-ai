@@ -1,0 +1,20 @@
+README.md
+  s_f42c33bebed437::t_6bb3b268e4ffac 88
+  s_f42c33bebed437::t_b60bc5ece387ba 266-267
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.3",
+  "base_commit_sha": "b8dd10cb0be5d0743783627b0e823cfa4e783728",
+  "prompts": {},
+  "sessions": {
+    "s_f42c33bebed437": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "08738c1e-11b9-4863-8858-096893583de9",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "benkmoore <ben.karl.moore@gmail.com>"
+    }
+  }
+}
